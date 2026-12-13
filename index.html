@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Long-Chillz! | Nostalgic Malaysian Soda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Cherry+Bomb+One&family=Lobster&family=Noto+Sans:wght@400;600&family=Salsa&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* logos beside the footer links */
+    .footer .follow a{display:inline-flex;align-items:center;gap:calc(4 * var(--u))}
+    .footer .follow img{width:calc(12 * var(--u));height:calc(12 * var(--u));object-fit:contain}
+    /* "watch on TikTok" link inside the phone */
+    .screen .watch{display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:calc(12 * var(--u));
+      text-align:center;color:#fff;font-size:calc(9 * var(--u));font-weight:600}
+    /* review slider: one comment at the center, arrows on both sides */
+    .review-slider{position:relative;margin-top:calc(26 * var(--u))}
+    .review-slider .cards{margin-top:0;gap:calc(108 * var(--u))}
+    .review-slider .card{scroll-snap-stop:always}
+    .review-slider .arrow{top:calc(37 * var(--u))}
+    .review-slider .prev{left:calc(40 * var(--u))}
+    .review-slider .next{right:calc(40 * var(--u))}
+  </style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="d-orange" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#f47421"/><circle cx="50" cy="50" r="45" fill="#ffedc2"/><g fill="#ffa624"><path d="M50 50 L84.9 52.4 A35 35 0 0 1 76.4 73.0Z"/><path d="M50 50 L73.0 76.4 A35 35 0 0 1 52.4 84.9Z"/><path d="M50 50 L47.6 84.9 A35 35 0 0 1 27.0 76.4Z"/><path d="M50 50 L23.6 73.0 A35 35 0 0 1 15.1 52.4Z"/><path d="M50 50 L15.1 47.6 A35 35 0 0 1 23.6 27.0Z"/><path d="M50 50 L27.0 23.6 A35 35 0 0 1 47.6 15.1Z"/><path d="M50 50 L52.4 15.1 A35 35 0 0 1 73.0 23.6Z"/><path d="M50 50 L76.4 27.0 A35 35 0 0 1 84.9 47.6Z"/></g></symbol><symbol id="d-flower" viewBox="0 0 100 100"><g fill="currentColor"><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(0 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(45 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(90 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(135 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(180 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(225 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(270 50 50)"/><path d="M50 46 C36 20 40 4 50 4 C60 4 64 20 50 46Z" transform="rotate(315 50 50)"/></g></symbol><symbol id="d-leaf" viewBox="0 0 100 100"><path fill="#00bf63" d="M4 62 C20 26 62 18 96 30 C80 70 36 84 4 62Z"/><path d="M12 62 C40 52 62 44 84 35" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/></symbol><symbol id="d-grapes" viewBox="0 0 100 100"><path d="M57 24 C58 14 64 8 72 5" stroke="#7a5310" stroke-width="5" fill="none"/><path fill="#00bf63" d="M62 14 C40 0 24 8 20 20 C36 26 52 24 62 14Z"/><circle cx="38" cy="32" r="11" fill="#5b168f"/><circle cx="58" cy="30" r="11" fill="#8a3fc4"/><circle cx="76" cy="36" r="11" fill="#5b168f"/><circle cx="28" cy="48" r="11" fill="#8a3fc4"/><circle cx="48" cy="48" r="11" fill="#5b168f"/><circle cx="68" cy="50" r="11" fill="#8a3fc4"/><circle cx="38" cy="64" r="11" fill="#5b168f"/><circle cx="58" cy="66" r="11" fill="#8a3fc4"/><circle cx="48" cy="82" r="11" fill="#5b168f"/></symbol><symbol id="d-root" viewBox="0 0 100 100"><g fill="none" stroke-linecap="round"><path d="M12 82 C34 70 40 44 62 34 S84 18 90 10" stroke="#5a2a14" stroke-width="13"/><path d="M42 54 C56 60 62 74 78 78 M62 34 C58 24 46 22 42 12" stroke="#7b3c1c" stroke-width="8"/><path d="M20 77 C36 66 42 46 60 37" stroke="#c98a55" stroke-width="3"/></g></symbol><symbol id="d-scoop" viewBox="0 0 100 100"><path fill="#fff6e2" stroke="#b39462" stroke-width="2" d="M16 66 C10 34 28 12 52 12 C78 12 90 34 84 66 C98 68 94 82 80 80 C70 90 60 78 50 84 C38 90 30 78 20 82 C4 82 4 68 16 66Z"/><path fill="#f0d5a5" d="M62 17 C80 26 86 44 83 64 L72 62 C77 44 73 28 62 17Z"/></symbol><symbol id="d-cherry" viewBox="0 0 100 100"><path d="M32 66 C36 40 52 24 70 12 M68 68 C68 46 68 30 70 12" stroke="#3f7d20" stroke-width="4" fill="none"/><path fill="#00bf63" d="M70 12 C80 2 94 6 96 18 C84 24 74 20 70 12Z"/><circle cx="31" cy="74" r="19" fill="#e5243b"/><circle cx="70" cy="76" r="19" fill="#c3152c"/><g fill="#fff" opacity=".6"><circle cx="24" cy="68" r="4"/><circle cx="63" cy="70" r="4"/></g></symbol><symbol id="d-strawberry" viewBox="0 0 100 100"><path fill="#ee3350" d="M50 94 C24 80 8 52 18 34 C28 18 42 30 50 28 C58 30 72 18 82 34 C92 52 76 80 50 94Z"/><path fill="#00bf63" d="M50 32 L28 22 L42 20 L38 6 L50 17 L62 6 L58 20 L72 22Z"/><g fill="#ffe27a"><circle cx="34" cy="44" r="2.5"/><circle cx="52" cy="50" r="2.5"/><circle cx="70" cy="44" r="2.5"/><circle cx="40" cy="64" r="2.5"/><circle cx="62" cy="64" r="2.5"/><circle cx="51" cy="78" r="2.5"/></g></symbol><symbol id="d-melon" viewBox="0 0 100 100"><path fill="#1d8f4a" d="M4 34 H96 C94 64 74 84 50 84 C26 84 6 64 4 34Z"/><path fill="#d8f3b0" d="M10 34 H90 C88 60 71 77 50 77 C29 77 12 60 10 34Z"/><path fill="#f4465a" d="M16 34 H84 C82 56 68 71 50 71 C32 71 18 56 16 34Z"/><g fill="#3b1a14"><circle cx="34" cy="46" r="3"/><circle cx="50" cy="56" r="3"/><circle cx="66" cy="46" r="3"/></g></symbol></svg>
+
+<div class="page">
+
+  <nav class="nav" aria-label="Main">
+    <a href="#home" class="active">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#drinks">DRINKS</a>
+    <a href="#review">REVIEW</a>
+    <a href="#shop">SHOP</a>
+  </nav>
+
+  <header class="hero" id="home">
+    <img class="hero-photo" src="assets/img/hero-car.jpg" alt="Long-Chillz sodas on the boot of a vintage car at sunset">
+    <div class="hero-fade"></div>
+    <img class="hero-logo" src="assets/img/logo-white.png" alt="Long-Chillz logo">
+    <svg class="hero-wave" viewBox="0 0 360 90" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#f99b53" d="M0 38 C40 72 80 78 130 60 C190 36 215 18 270 24 C310 29 340 44 360 58 V90 H0Z"/>
+      <g fill="none" stroke-width="14">
+        <path stroke="#f47421" d="M-5 12 C35 52 80 58 130 40 C190 16 215 2 270 7 C310 11 340 26 365 46"/>
+        <path stroke="#fcc70e" d="M-5 26 C35 66 80 72 130 54 C190 30 215 16 270 21 C310 25 340 40 365 60"/>
+        <path stroke="#52c3be" d="M-5 40 C35 80 80 86 130 68 C190 44 215 30 270 35 C310 39 340 54 365 74"/>
+      </g>
+    </svg>
+  </header>
+
+  <section class="drinks" id="drinks">
+    <h1 class="title">STILL SAME TASTE WOH</h1>
+    <p class="subtitle" id="flavour-line">OREN. LAST TIME FIGHT WITH COUSIN FOR THIS ONE.</p>
+
+    <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Flavours">
+      <svg class="deco slot slot1" aria-hidden="true"><use href="#d-orange"/></svg><svg class="deco slot slot2" aria-hidden="true"><use href="#d-orange"/></svg><svg class="deco slot slot3" aria-hidden="true"><use href="#d-leaf"/></svg><svg class="deco slot slot4" aria-hidden="true"><use href="#d-leaf"/></svg><svg class="deco slot slot5" aria-hidden="true"><use href="#d-flower"/></svg><svg class="deco slot slot6" aria-hidden="true"><use href="#d-flower"/></svg>
+      <img id="bottle" class="bottle" src="assets/img/oren.png" alt="Oren (orange) soda bottle">
+      <button class="arrow prev" type="button" aria-label="Previous flavour"></button>
+      <button class="arrow next" type="button" aria-label="Next flavour"></button>
+      <p id="flavour-status" class="sr-only" aria-live="polite"></p>
+    </div>
+
+    <a class="shop-btn" href="#shop">GRAB ONE LAH</a>
+  </section>
+
+  <div class="ticker" aria-label="Long-Chillz, since 1910, drink sejuk sedap">
+    <div class="ticker-track" aria-hidden="true">
+      <span>LONG-CHILLZ</span><span>SINCE 1910</span><span>LONG-CHILLZ</span><span>DRINK SEJUK, SEDAP</span>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <img class="about-photo" src="assets/img/lifestyle.jpg" alt="Friends enjoying bottles of Long-Chillz">
+    <a class="pairing-btn" href="#shop">MAKAN WITH WHAT AH?</a>
+    <svg class="edge" viewBox="0 0 360 50" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#fffaeb" d="M0 40 C30 32 70 40 100 28 C125 16 135 2 170 3 C210 4 220 18 260 16 C300 14 320 22 360 14 V50 H0Z"/>
+    </svg>
+  </section>
+
+  <section class="review" id="review">
+    <h2 class="title dark">PEOPLE SAY</h2>
+    <p class="subtitle dark">NOT WE SAY ONE. THEY SAY.</p>
+
+    <div class="review-slider">
+    <div class="cards" tabindex="0" aria-label="Customer reviews, swipe to see more">
+      <blockquote class="card purple"><p>[ A REAL CUSTOMER REVIEW GOES HERE ]</p><footer>Name</footer></blockquote>
+      <blockquote class="card teal"><p>[ A REAL CUSTOMER REVIEW GOES HERE ]</p><footer>Name</footer></blockquote>
+      <blockquote class="card orange"><p>[ A REAL CUSTOMER REVIEW GOES HERE ]</p><footer>Name</footer></blockquote>
+    </div>
+      <button class="arrow prev" type="button" aria-label="Previous review"></button>
+      <button class="arrow next" type="button" aria-label="Next review"></button>
+    </div>
+
+    <svg class="deco scoop" viewBox="0 0 100 78" aria-hidden="true">
+      <path fill="#fff6e2" stroke="#b39462" stroke-width="1.5" d="M14 58 C8 24 28 3 52 3 C78 3 92 26 86 58 C100 60 98 72 84 72 C74 80 62 70 52 74 C40 80 28 70 18 73 C2 75 0 60 14 58Z"/>
+      <path fill="#f0d5a5" d="M62 8 C82 18 88 38 85 57 L72 56 C78 36 74 20 62 8Z M22 56 C40 50 50 62 72 56 L70 62 C50 68 40 58 22 56Z"/>
+    </svg>
+    <svg class="deco grapes-left" viewBox="0 0 120 108" aria-hidden="true"><path d="M70 34 C84 24 88 14 92 4" stroke="#7a5310" stroke-width="5" fill="none"/><path fill="#00bf63" d="M90 14 C100 2 114 6 118 16 C108 14 108 30 92 22Z"/><circle cx="62" cy="30" r="12" fill="#6c4a9e"/><circle cx="82" cy="34" r="12" fill="#8a63b8"/><circle cx="44" cy="42" r="12" fill="#6c4a9e"/><circle cx="68" cy="50" r="12" fill="#8a63b8"/><circle cx="94" cy="50" r="12" fill="#6c4a9e"/><circle cx="30" cy="58" r="12" fill="#8a63b8"/><circle cx="52" cy="60" r="12" fill="#6c4a9e"/><circle cx="84" cy="66" r="12" fill="#8a63b8"/><circle cx="18" cy="76" r="12" fill="#6c4a9e"/><circle cx="40" cy="78" r="12" fill="#8a63b8"/><circle cx="64" cy="76" r="12" fill="#6c4a9e"/><circle cx="12" cy="92" r="12" fill="#8a63b8"/><circle cx="34" cy="94" r="12" fill="#6c4a9e"/></svg><svg class="deco orange-right" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f47421"/><circle cx="50" cy="50" r="45" fill="#ffedc2"/><g fill="#ffa624"><path d="M50 50 L84.9 52.4 A35 35 0 0 1 76.4 73.0Z"/><path d="M50 50 L73.0 76.4 A35 35 0 0 1 52.4 84.9Z"/><path d="M50 50 L47.6 84.9 A35 35 0 0 1 27.0 76.4Z"/><path d="M50 50 L23.6 73.0 A35 35 0 0 1 15.1 52.4Z"/><path d="M50 50 L15.1 47.6 A35 35 0 0 1 23.6 27.0Z"/><path d="M50 50 L27.0 23.6 A35 35 0 0 1 47.6 15.1Z"/><path d="M50 50 L52.4 15.1 A35 35 0 0 1 73.0 23.6Z"/><path d="M50 50 L76.4 27.0 A35 35 0 0 1 84.9 47.6Z"/></g></svg>
+    <svg class="edge" viewBox="0 0 360 60" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#fcc70e" d="M0 40 C10 33 28 36 24 28 C10 14 35 2 60 6 C90 14 130 8 165 1 C200 -4 250 2 270 14 C290 28 330 18 360 24 V60 H0Z"/>
+    </svg>
+  </section>
+
+  <section class="social" aria-labelledby="social-title">
+    <h2 class="title" id="social-title">TIKTOK ALSO GOT</h2>
+    <p class="subtitle">COLD DRINKS, SILLY VIDEOS. COME TENGOK LAH.</p>
+    <div class="stage">
+      <svg class="deco orange-phone" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f47421"/><circle cx="50" cy="50" r="45" fill="#ffedc2"/><g fill="#ffa624"><path d="M50 50 L84.9 52.4 A35 35 0 0 1 76.4 73.0Z"/><path d="M50 50 L73.0 76.4 A35 35 0 0 1 52.4 84.9Z"/><path d="M50 50 L47.6 84.9 A35 35 0 0 1 27.0 76.4Z"/><path d="M50 50 L23.6 73.0 A35 35 0 0 1 15.1 52.4Z"/><path d="M50 50 L15.1 47.6 A35 35 0 0 1 23.6 27.0Z"/><path d="M50 50 L27.0 23.6 A35 35 0 0 1 47.6 15.1Z"/><path d="M50 50 L52.4 15.1 A35 35 0 0 1 73.0 23.6Z"/><path d="M50 50 L76.4 27.0 A35 35 0 0 1 84.9 47.6Z"/></g></svg>
+      <div class="phone">
+        <div class="screen">
+          <a class="watch" href="https://vt.tiktok.com/ZSGkBgTp6/" target="_blank" rel="noopener">&#9654; WATCH ON TIKTOK</a>
+        </div>
+        <svg class="phone-ui" viewBox="0 0 166 62" aria-hidden="true"><g fill="#fff"><rect x="3" width="51" height="6" rx="3"/><g opacity=".5"><rect x="3" y="9" width="30" height="5" rx="2.5"/><rect x="3" y="17" width="85" height="5" rx="2.5"/><rect x="3" y="36" width="160" height="1.5"/></g><path d="M14 51l6-5 6 5v7h-12z M56 45l-6 9h5l-2 6 7-9h-5z"/><rect x="76" y="46" width="15" height="11" rx="4"/><path d="M111 47h13v9h-6l-4 3v-3h-3z M146 48a4 4 0 1 0 8 0a4 4 0 1 0-8 0 M143 59c0-9 14-9 14 0z"/></g><path stroke="#000" stroke-width="1.6" d="M83.5 48v7M80 51.5h7"/></svg>
+        <div class="phone-bar" aria-hidden="true"></div>
+        <button class="sound" type="button" aria-pressed="false" disabled>SOUND OFF</button>
+      </div>
+      <a class="bubble tiktok" href="#"><img src="assets/img/icon-tiktok.png" alt="TikTok"></a>
+      <a class="bubble instagram" href="#"><img src="assets/img/icon-instagram.png" alt="Instagram"></a>
+      <a class="bubble facebook" href="#"><img src="assets/img/icon-facebook.png" alt="Facebook"></a>
+      <a class="bubble threads" href="#"><img src="assets/img/icon-threads.png" alt="Threads"></a>
+      <svg class="deco grapes-phone" viewBox="0 0 120 108" aria-hidden="true"><path d="M70 34 C84 24 88 14 92 4" stroke="#7a5310" stroke-width="5" fill="none"/><path fill="#00bf63" d="M90 14 C100 2 114 6 118 16 C108 14 108 30 92 22Z"/><circle cx="62" cy="30" r="12" fill="#6d12b5"/><circle cx="82" cy="34" r="12" fill="#6d12b5"/><circle cx="44" cy="42" r="12" fill="#6d12b5"/><circle cx="68" cy="50" r="12" fill="#6d12b5"/><circle cx="94" cy="50" r="12" fill="#6d12b5"/><circle cx="30" cy="58" r="12" fill="#6d12b5"/><circle cx="52" cy="60" r="12" fill="#6d12b5"/><circle cx="84" cy="66" r="12" fill="#6d12b5"/><circle cx="18" cy="76" r="12" fill="#6d12b5"/><circle cx="40" cy="78" r="12" fill="#6d12b5"/><circle cx="64" cy="76" r="12" fill="#6d12b5"/><circle cx="12" cy="92" r="12" fill="#6d12b5"/><circle cx="34" cy="94" r="12" fill="#6d12b5"/></svg>
+    </div>
+  </section>
+
+  <section class="gallery" id="shop" aria-label="Gallery">
+    <img src="assets/img/float.jpg" alt="Sarsi ice cream float">
+    <img src="assets/img/sharing.jpg" alt="Hands sharing a bottle of Anggur">
+    <img src="assets/img/sticker-laptop.jpg" alt="Long-Chillz stickers on a laptop">
+    <img src="assets/img/food-pairing.jpg" alt="Soda served with food">
+    <img src="assets/img/vending.jpg" alt="Child drinking beside a Long-Chillz vending machine">
+    <img class="sticker" src="assets/img/mascot.png" alt="">
+  </section>
+
+  <footer class="footer">
+    <p class="brand">Long-Chillz!</p>
+    <ul class="follow">
+      <li><a href="https://www.instagram.com/longchillz.my?evlk=MXQwZ2s0emxsY2JvbA=="><img src="assets/img/icon-instagram.png" alt="">INSTAGRAM</a></li>
+      <li><a href="https://www.tiktok.com/@longchillz.my?_r=1&_t=ZS-9CBufJK99w0"><img src="assets/img/icon-tiktok.png" alt="">TIKTOK</a></li>
+    </ul>
+    <ul class="right">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#drinks">DRINKS</a></li>
+      <li><a href="#review">REVIEW</a></li>
+      <li><a href="#shop">SHOP</a></li>
+    </ul>
+  </footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
